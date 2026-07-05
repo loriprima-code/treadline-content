@@ -1,0 +1,2560 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "id": 1,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "That first breath of spring air when you step outside — what did it actually feel like today?"
+    },
+    {
+      "id": 2,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Your boots and the mud had a whole conversation today. What did that sound like?"
+    },
+    {
+      "id": 3,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "What’s the first thing you smelled when you hit the trail today?"
+    },
+    {
+      "id": 4,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Did you touch anything growing today — moss, bark, a new bud? What surprised you about it?"
+    },
+    {
+      "id": 5,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Stop for a sec and just listen. What birds are out there right now?"
+    },
+    {
+      "id": 6,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Did you notice the temperature shift when you walked from sun into shade? How big was it?"
+    },
+    {
+      "id": 7,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "How does it feel to have a pack on your back again after winter? Heavy? Exciting? Both?"
+    },
+    {
+      "id": 8,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Did your water taste different out here today? Sometimes spring air just makes everything hit different."
+    },
+    {
+      "id": 9,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Spot any new buds today? That electric green is hard to miss — what caught your eye?"
+    },
+    {
+      "id": 10,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "How was the air on the uphills today — crisp and easy to breathe, or thick and humid?"
+    },
+    {
+      "id": 11,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Wind through bare branches sounds totally different from wind through leaves. Did you hear both today?"
+    },
+    {
+      "id": 12,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "The ground is thawing out. Could you feel it underfoot — soft, squishy, giving way?"
+    },
+    {
+      "id": 13,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Did you catch any spring rain out there? What did those first drops feel like?"
+    },
+    {
+      "id": 14,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "How did the light change as your hike wound down? Late spring light does something special."
+    },
+    {
+      "id": 15,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "All this spring moisture — how’s your body dealing with it compared to the dry cold?"
+    },
+    {
+      "id": 16,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "What does the trail sound like at 5 AM now that spring is waking everything up?"
+    },
+    {
+      "id": 17,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Can you tell when a stretch of trail has bounced back from winter? What tips you off?"
+    },
+    {
+      "id": 18,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "How do your shoes feel on this damp ground versus the frozen stuff from a few weeks ago?"
+    },
+    {
+      "id": 19,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "That smell where last year’s dead leaves meet this year’s fresh dirt — did you catch it today?"
+    },
+    {
+      "id": 20,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "The spring sun hits different. How’s the glare changing the way the trail looks ahead?"
+    },
+    {
+      "id": 21,
+      "season": "spring",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Poles on wet earth versus dry rock — two completely different rhythms. What was the mix today?"
+    },
+    {
+      "id": 22,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Everything outside is waking up. What part of you feels like it’s waking up too?"
+    },
+    {
+      "id": 23,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Any hiking goals for this year? How are you feeling about them right now?"
+    },
+    {
+      "id": 24,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "What from winter are you happy to leave behind as you walk today?"
+    },
+    {
+      "id": 25,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Does being out here make your regular indoor life look any different?"
+    },
+    {
+      "id": 26,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "New growth is everywhere. Where do you feel some new growth happening in your own life?"
+    },
+    {
+      "id": 27,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "If this trail could tell you one thing about the months ahead, what do you think it’d say?"
+    },
+    {
+      "id": 28,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "How’s your relationship with your body different now that you’re getting out on trails again?"
+    },
+    {
+      "id": 29,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Spring streams are running fast. Does anything in your life feel like it’s moving at that same pace?"
+    },
+    {
+      "id": 30,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Spring hikes are unpredictable — mud, rain, surprise sun. Sound like anything else in your life?"
+    },
+    {
+      "id": 31,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What’s a habit you’re trying to build right now that matches this fresh-start energy?"
+    },
+    {
+      "id": 32,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Ever felt stuck and then something just shifted? What’s melting in your life right now?"
+    },
+    {
+      "id": 33,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What’s something you’re protecting right now so it has room to grow?"
+    },
+    {
+      "id": 34,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Dead wood and new green, right next to each other. What does that make you think about?"
+    },
+    {
+      "id": 35,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "The snow’s gone and everything underneath is showing again. What’s coming back to the surface for you?"
+    },
+    {
+      "id": 36,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Hundreds of miles left. What’s keeping you focused on just today’s steps?"
+    },
+    {
+      "id": 37,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "What counts as \"comfortable\" now? Has that changed since you started?"
+    },
+    {
+      "id": 38,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "What keeps playing on repeat in your head during the long flat stretches?"
+    },
+    {
+      "id": 39,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Spring blooms fast and fades fast. Does anything about that hit close to home right now?"
+    },
+    {
+      "id": 40,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "When spring storms mess with your plans, how do you talk yourself through it?"
+    },
+    {
+      "id": 41,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Who were you before you started this? What parts of that person are you shedding mile by mile?"
+    },
+    {
+      "id": 42,
+      "season": "spring",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Standing in the middle of all this trail — does it shift how big or small your life feels?"
+    },
+    {
+      "id": 43,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Did you spot the first wildflower today? What color was it and where was it growing?"
+    },
+    {
+      "id": 44,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any streams or creeks running today? How fast and what’s the water carrying?"
+    },
+    {
+      "id": 45,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Check the bark on the trees around you — any signs that bugs are waking up?"
+    },
+    {
+      "id": 46,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "What were the clouds doing today? Moving fast, sitting still, building into something?"
+    },
+    {
+      "id": 47,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Ferns unfurling is one of the coolest things spring does. See any fiddleheads today?"
+    },
+    {
+      "id": 48,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any tracks in the mud? Who else was out here before you?"
+    },
+    {
+      "id": 49,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "How many different greens can you count in the undergrowth right now?"
+    },
+    {
+      "id": 50,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "With the leaves not fully out yet, how much sun is actually hitting the forest floor?"
+    },
+    {
+      "id": 51,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Did you follow a bird or a bee with your eyes today? What was it up to?"
+    },
+    {
+      "id": 52,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Any rock layers exposed from winter erosion? What colors and textures are showing?"
+    },
+    {
+      "id": 53,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "See any nurse logs with seedlings growing out of them? Life from decay — pretty wild."
+    },
+    {
+      "id": 54,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Did the plants change as you gained elevation today? What was different up higher?"
+    },
+    {
+      "id": 55,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Find any water sources today? How clear was the water, and was anything living in it?"
+    },
+    {
+      "id": 56,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Any birds being territorial or working on nests? What did you notice?"
+    },
+    {
+      "id": 57,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Valley floor versus ridgeline — how different were the microclimates today?"
+    },
+    {
+      "id": 58,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Has the forest changed as you’ve moved north or climbed higher? What’s different?"
+    },
+    {
+      "id": 59,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Are you hiking into spring or is spring chasing you? Who’s ahead right now?"
+    },
+    {
+      "id": 60,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How’s the trail handling all the spring runoff? Any sections getting washed out?"
+    },
+    {
+      "id": 61,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Could you tell when you crossed into more protected or fragile land today? What changed?"
+    },
+    {
+      "id": 62,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any winter storm damage on the trail? Nature’s already reclaiming it, right?"
+    },
+    {
+      "id": 63,
+      "season": "spring",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any larger wildlife acting differently now that spring’s here? What did you see?"
+    },
+    {
+      "id": 64,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "That damp earth smell — does it take you back to anything from when you were a kid?"
+    },
+    {
+      "id": 65,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Do you remember the first time you ever walked through the woods? How does today compare?"
+    },
+    {
+      "id": 66,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Any spring traditions or memories that feel connected to the energy of today’s hike?"
+    },
+    {
+      "id": 67,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Ever get caught in a sudden rainstorm? How’d you handle it then versus how you’d handle it now?"
+    },
+    {
+      "id": 68,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "What’s the first time you remember being totally fascinated by a bug, bird, or plant?"
+    },
+    {
+      "id": 69,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Is there someone who would’ve loved being out here with you today? What would they say about this spot?"
+    },
+    {
+      "id": 70,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "What moment from this past winter makes you appreciate today’s warmth the most?"
+    },
+    {
+      "id": 71,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Remember your first big viewpoint or summit? How far have you come since then?"
+    },
+    {
+      "id": 72,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Got a trail snack that takes you right back to a specific trip? What’s the memory?"
+    },
+    {
+      "id": 73,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Think of a hike that went completely sideways. What did it teach you that stuck?"
+    },
+    {
+      "id": 74,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Does the light out here today remind you of anywhere else? Where?"
+    },
+    {
+      "id": 75,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Who showed you how to get ready for a hike? What do you remember about learning that?"
+    },
+    {
+      "id": 76,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Is there a song that’s forever linked to spring hiking for you?"
+    },
+    {
+      "id": 77,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "When’s the last time nature really surprised you? How does today’s trail stack up?"
+    },
+    {
+      "id": 78,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Think about your first week on trail. How different does your body feel now versus then?"
+    },
+    {
+      "id": 79,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Which town stop or milestone sticks out the most so far?"
+    },
+    {
+      "id": 80,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "The life you left behind to do this — how far away does it feel right now?"
+    },
+    {
+      "id": 81,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Any veteran hiker advice that’s actually saved you this spring?"
+    },
+    {
+      "id": 82,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Remember the moment you decided to do this? Does that reason still hold up?"
+    },
+    {
+      "id": 83,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "What’s the funniest or most surreal thing that’s happened on trail this season?"
+    },
+    {
+      "id": 84,
+      "season": "spring",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Any past gear failure that totally changed what you carry now?"
+    },
+    {
+      "id": 85,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "What about your body made today’s miles possible? Give it some credit."
+    },
+    {
+      "id": 86,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Which piece of gear earned its keep today?"
+    },
+    {
+      "id": 87,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Someone maintains this trail so you can walk it. That’s pretty cool, right?"
+    },
+    {
+      "id": 88,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "What’s the first thing you’re looking forward to when you get home — a shower, a meal, the couch?"
+    },
+    {
+      "id": 89,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Was there a moment of total quiet on the trail today? How did that feel?"
+    },
+    {
+      "id": 90,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Who made it possible for you to get out here today?"
+    },
+    {
+      "id": 91,
+      "season": "spring",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "What was the best thing about today’s weather?"
+    },
+    {
+      "id": 92,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "That moment you stepped into shade after a hot stretch — did you appreciate it in real time?"
+    },
+    {
+      "id": 93,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Cold water after a steep climb just hits different. How good was it today?"
+    },
+    {
+      "id": 94,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "These long summer days mean no rush. Did you take advantage of the extra daylight?"
+    },
+    {
+      "id": 95,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "What snack tasted ten times better than it would at home just because you were hungry and outside?"
+    },
+    {
+      "id": 96,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Any flat stretches today that gave your legs a break? Those are a gift."
+    },
+    {
+      "id": 97,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Who first got you out on a summer hike? What do you remember about them?"
+    },
+    {
+      "id": 98,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "What thing from regular life are you happiest to be away from right now?"
+    },
+    {
+      "id": 99,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "How many miles has your favorite pair of hiking shoes carried you now? They deserve a shoutout."
+    },
+    {
+      "id": 100,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Did a breeze hit at exactly the right moment today? That kind of timing feels like a gift."
+    },
+    {
+      "id": 101,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "This trail is here for everyone. How does it feel to walk on public land that’s been preserved?"
+    },
+    {
+      "id": 102,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Taking your boots off after a long hot hike — is there a better feeling?"
+    },
+    {
+      "id": 103,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Were the trail markers solid today? There’s something nice about never having to wonder if you’re lost."
+    },
+    {
+      "id": 104,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Was there a view today that made the sweat and effort completely worth it?"
+    },
+    {
+      "id": 105,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Your body kept you cool in the heat today. That’s pretty amazing when you think about it."
+    },
+    {
+      "id": 106,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Any trail magic today? Sometimes a stranger with cold sodas is the best person on earth."
+    },
+    {
+      "id": 107,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "A reliable water source on a dry stretch — how relieved were you when you found it?"
+    },
+    {
+      "id": 108,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Your legs know what they’re doing now. When did you first notice your trail legs kicking in?"
+    },
+    {
+      "id": 109,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "A dry tent and no bugs tonight — the simple things really are everything out here, aren’t they?"
+    },
+    {
+      "id": 110,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "The people out here get it. Who made you feel less alone on trail this week?"
+    },
+    {
+      "id": 111,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Any clutch gear repairs or hacks that saved you this week?"
+    },
+    {
+      "id": 112,
+      "season": "summer",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "You kept moving through the hottest part of the day. What kept you going?"
+    },
+    {
+      "id": 113,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Sitting at a viewpoint looking back at where you started — what does it make you think about?"
+    },
+    {
+      "id": 114,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Summer’s got a lot of energy. Are you riding it well, or are you burning through it too fast?"
+    },
+    {
+      "id": 115,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "What’s making you feel alive out here that you don’t really get at home?"
+    },
+    {
+      "id": 116,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Bugs, heat, sweat — how’d you handle the uncomfortable parts today?"
+    },
+    {
+      "id": 117,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Standing in the middle of the woods — what does freedom feel like right now?"
+    },
+    {
+      "id": 118,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Where in your regular life could you use more of this \"slow down and look around\" energy?"
+    },
+    {
+      "id": 119,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Were you alone out there today? Did it feel peaceful or a little lonely?"
+    },
+    {
+      "id": 120,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Big landscapes have a way of shrinking your worries. Did that happen today?"
+    },
+    {
+      "id": 121,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Were you focused on reaching the destination, or did you let yourself enjoy the middle part?"
+    },
+    {
+      "id": 122,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What goes through your mind when you push past where you normally quit?"
+    },
+    {
+      "id": 123,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "A full day relying on yourself out here — does that confidence carry over into the rest of your week?"
+    },
+    {
+      "id": 124,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What are you carrying in your head right now that’s heavier than your pack?"
+    },
+    {
+      "id": 125,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Did the quiet out here give you any clarity on something you’ve been chewing on?"
+    },
+    {
+      "id": 126,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What do you want to take from this hike back into your regular week?"
+    },
+    {
+      "id": 127,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Your days are measured in miles now, not hours. How has that changed your relationship with time?"
+    },
+    {
+      "id": 128,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "No notifications, no status, no news cycle. What happens to your mind when all that falls away?"
+    },
+    {
+      "id": 129,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "\"The trail provides\" — has that actually been true for you? When?"
+    },
+    {
+      "id": 130,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "You hit a big milestone and then... what? Does it feel flat after, or does the next one pull you forward?"
+    },
+    {
+      "id": 131,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "What have other thru-hikers taught you about people in general?"
+    },
+    {
+      "id": 132,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "The scenery gets more beautiful and your body gets more beat up. How do you hold both of those at once?"
+    },
+    {
+      "id": 133,
+      "season": "summer",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "When you eventually go home, what part of your trail self do you want to keep?"
+    },
+    {
+      "id": 134,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "Did you cross paths with anyone today? Even a quick nod or a hello — what was it like?"
+    },
+    {
+      "id": 135,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "Hiking with someone? How did the trail affect the conversation — or the comfortable silence?"
+    },
+    {
+      "id": 136,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "Anyone back home wondering where you are right now? What would you tell them about this moment?"
+    },
+    {
+      "id": 137,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "Look at the mix of people at the trailhead — all different, all here for the same thing. What do you all share?"
+    },
+    {
+      "id": 138,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "If you could teleport one person here to see this exact view, who’d it be?"
+    },
+    {
+      "id": 139,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "If a friend asked \"why’d you go on that hike?\" — what would you say right now?"
+    },
+    {
+      "id": 140,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "explorer",
+      "text": "When faster hikers pass you, what’s your internal reaction — does it bug you, or are you running your own hike?"
+    },
+    {
+      "id": 141,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "Chat with anyone out there today? What’s their story?"
+    },
+    {
+      "id": 142,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "If you’re hiking with people, how does the vibe change when the trail gets steep?"
+    },
+    {
+      "id": 143,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "People have been walking these paths for thousands of years. Does knowing that change how you see the trail?"
+    },
+    {
+      "id": 144,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "Any trail etiquette moments today — good or bad? Yielding, trash, music from speakers?"
+    },
+    {
+      "id": 145,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "Who in your life makes you want to be a better hiker? What is it about them?"
+    },
+    {
+      "id": 146,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "Got anyone in your life who thinks hiking sounds terrible? How do you sell it to them?"
+    },
+    {
+      "id": 147,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "dayHiker",
+      "text": "Ever share a summit with total strangers? There’s something about that — what does it feel like?"
+    },
+    {
+      "id": 148,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "Trail family, trail magic, trail angels — who crossed your path today?"
+    },
+    {
+      "id": 149,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "How do you handle it when your trail family has different paces or different plans?"
+    },
+    {
+      "id": 150,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "Did anyone go out of their way to help you recently? What happened?"
+    },
+    {
+      "id": 151,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "Walking into a trail town all dusty and beat up while tourists stare — what’s that like?"
+    },
+    {
+      "id": 152,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "People bond fast out here. Why do you think that is?"
+    },
+    {
+      "id": 153,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "Who’s keeping your spirits up right now? Give them a shoutout."
+    },
+    {
+      "id": 154,
+      "season": "summer",
+      "category": "people",
+      "hikerType": "thruHiker",
+      "text": "Trail friends come and go — someone speeds up, someone drops out. How do you handle the goodbyes?"
+    },
+    {
+      "id": 155,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any wildflowers out today? Who’s visiting them — bees, butterflies, something else?"
+    },
+    {
+      "id": 156,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "What did the sunlight look like filtering through the leaves today?"
+    },
+    {
+      "id": 157,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Did you pass any water today? The plants near water always look different — did you notice?"
+    },
+    {
+      "id": 158,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "What was the dirt like underfoot — dusty, rocky, packed hard from the heat?"
+    },
+    {
+      "id": 159,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Spot any birds hunting or foraging? What were they doing?"
+    },
+    {
+      "id": 160,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any berries or wild fruit out there? Ripe yet or still working on it?"
+    },
+    {
+      "id": 161,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Walk through any spiderwebs today? Those things are actually incredible if you stop and look at them."
+    },
+    {
+      "id": 162,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "How did the plants change from the trailhead to the highest point of your hike?"
+    },
+    {
+      "id": 163,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Where do the bugs go when it gets really hot? Did you notice them hiding out anywhere?"
+    },
+    {
+      "id": 164,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Did any of the trees look stressed — drought damage, fire scars, browning needles?"
+    },
+    {
+      "id": 165,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Any cool rock faces today? What colors and patterns showed up in the stone?"
+    },
+    {
+      "id": 166,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Cicadas, crickets, or just quiet? What was the soundtrack this afternoon?"
+    },
+    {
+      "id": 167,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Find any springs or seeps? They always create their own little world around them."
+    },
+    {
+      "id": 168,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "What was the visibility like today — hazy, smoky, or crystal clear?"
+    },
+    {
+      "id": 169,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Did the tree species change as you crossed passes or watersheds today? What shifted?"
+    },
+    {
+      "id": 170,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How’s the water situation compared to 50 miles back? Getting drier or holding steady?"
+    },
+    {
+      "id": 171,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How’s this section of trail holding up to all the foot traffic?"
+    },
+    {
+      "id": 172,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any interesting wildlife behavior up high? Summer abundance changes everything."
+    },
+    {
+      "id": 173,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "If you hit alpine tundra today, what adaptations jumped out at you? Life up there is tough."
+    },
+    {
+      "id": 174,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Did you watch weather build over the ridges today? How’d it change your plans?"
+    },
+    {
+      "id": 175,
+      "season": "summer",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Pass through any burned or logged areas? What’s growing back and how fast?"
+    },
+    {
+      "id": 176,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "What was the hardest part of today’s hike, and what did you tell yourself to get through it?"
+    },
+    {
+      "id": 177,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "How’d you deal with the heat today? Anything you’d do differently next time?"
+    },
+    {
+      "id": 178,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Any blisters, chafing, or sore spots? What did you do about them?"
+    },
+    {
+      "id": 179,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "That last mile — what got you through it?"
+    },
+    {
+      "id": 180,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Anything on the trail today that pushed you out of your comfort zone — a steep drop, a rocky scramble?"
+    },
+    {
+      "id": 181,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "When the trail got boring or the views weren’t there, what kept you moving?"
+    },
+    {
+      "id": 182,
+      "season": "summer",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Any gear frustrations today? What happened and how’d you work around it?"
+    },
+    {
+      "id": 183,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Crunchy leaves and cool air — does this take you back to anything from childhood?"
+    },
+    {
+      "id": 184,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Any fall traditions or family memories come to mind out here today?"
+    },
+    {
+      "id": 185,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Ever been lost — as a kid, or on a trail? What do you remember about finding your way again?"
+    },
+    {
+      "id": 186,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Best campfire memory — who was there, what did it smell like, how did it feel?"
+    },
+    {
+      "id": 187,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Got a favorite old jacket or pair of boots from the past? What’s the story behind them?"
+    },
+    {
+      "id": 188,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Remember watching a big storm from somewhere warm and safe? What was that feeling like?"
+    },
+    {
+      "id": 189,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Where were you exactly one year ago? How does that compare to where you are right now?"
+    },
+    {
+      "id": 190,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Ever hike somewhere totally different in fall? How did those autumn colors compare to today?"
+    },
+    {
+      "id": 191,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "You’ve got trail routines you’ve been fine-tuning for years. Which one served you best today?"
+    },
+    {
+      "id": 192,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "The forest is changing seasons. Have you been through a big transition yourself recently?"
+    },
+    {
+      "id": 193,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "What’s your best fall wildlife encounter ever? Where were you and what happened?"
+    },
+    {
+      "id": 194,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Ever get caught off guard by how early it gets dark in fall? Did that change how you plan now?"
+    },
+    {
+      "id": 195,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Someone taught you something useful once. Are you using any of that out here today?"
+    },
+    {
+      "id": 196,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Does this forest remind you of a book, movie, or scene from something? What is it?"
+    },
+    {
+      "id": 197,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Those scorching summer miles feel far away now, don’t they? How does the memory land with frost on the ground?"
+    },
+    {
+      "id": 198,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Some of the people who started with you aren’t out here anymore. Who comes to mind?"
+    },
+    {
+      "id": 199,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Which town stop from earlier on feels like a lifetime ago? What’s changed since then?"
+    },
+    {
+      "id": 200,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Was there a night on trail that genuinely scared you? How’d you find your way through it?"
+    },
+    {
+      "id": 201,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Best meal of the entire trip so far. What was it and why did it hit so hard?"
+    },
+    {
+      "id": 202,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Got a mantra or phrase that’s been your anchor for the last few hundred miles?"
+    },
+    {
+      "id": 203,
+      "season": "autumn",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Your body on day one versus your body right now — how different does it feel?"
+    },
+    {
+      "id": 204,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Close your eyes for a second. What do you hear? Leaves falling, wind, something scurrying?"
+    },
+    {
+      "id": 205,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Autumn sun on your face feels so different from summer sun. How would you describe it?"
+    },
+    {
+      "id": 206,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Crunching through dry leaves — is it more like a rhythm or more like static?"
+    },
+    {
+      "id": 207,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Pick up a pinecone or seed pod. What does it feel like in your hand?"
+    },
+    {
+      "id": 208,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "What does the air taste like today — sharp, smoky, crisp, something else?"
+    },
+    {
+      "id": 209,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Cold air going in, warmth building inside your jacket — notice that contrast today?"
+    },
+    {
+      "id": 210,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "explorer",
+      "text": "Find a leaf that’s half-changed color. What does that in-between look like?"
+    },
+    {
+      "id": 211,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "The sun is getting lower. How does that autumn angle change what the forest floor looks like?"
+    },
+    {
+      "id": 212,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "That rich, earthy smell of things breaking down — the forest putting itself to bed. Notice it today?"
+    },
+    {
+      "id": 213,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Wind through half-bare branches sounds different. More hollow? More rattly? What’d you hear?"
+    },
+    {
+      "id": 214,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Touch a rock in the shade, then one in the sun. How big is the temperature gap right now?"
+    },
+    {
+      "id": 215,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "A warm drink or lunch on a chilly ridge — how much did that change your mood today?"
+    },
+    {
+      "id": 216,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Can you see farther today than you could in summer? The air gets so clear this time of year."
+    },
+    {
+      "id": 217,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "dayHiker",
+      "text": "Did you hear the wind coming before it arrived? That approaching roar through the gaps is something."
+    },
+    {
+      "id": 218,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Your muscles in the cold morning versus after warming up — how different do they feel?"
+    },
+    {
+      "id": 219,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Waking up to condensation everywhere in your tent — what’s that like these fall mornings?"
+    },
+    {
+      "id": 220,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "How fast is the green disappearing? Can you actually see it change day to day now?"
+    },
+    {
+      "id": 221,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Frozen ground first thing in the morning — what does that feel like through your shoes?"
+    },
+    {
+      "id": 222,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Can you hear animals stashing food or prepping for winter along the trail?"
+    },
+    {
+      "id": 223,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Cold trail food versus the rare warm meal — what a difference, right?"
+    },
+    {
+      "id": 224,
+      "season": "autumn",
+      "category": "sensory",
+      "hikerType": "thruHiker",
+      "text": "Catch any woodsmoke drifting up from a valley today? What did it make you feel?"
+    },
+    {
+      "id": 225,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "The leaves are letting go. Is there anything you’re ready to let go of too?"
+    },
+    {
+      "id": 226,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "It’s harvest time. What’s something you worked for this year that actually paid off?"
+    },
+    {
+      "id": 227,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "The days are getting shorter. Does that feel restful to you, or does it make you antsy?"
+    },
+    {
+      "id": 228,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "A bare tree is still beautiful. What about you is still good even when you feel stripped down?"
+    },
+    {
+      "id": 229,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Winter’s coming. Where in your life do you need to conserve some energy?"
+    },
+    {
+      "id": 230,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Cool air, cool trail, cool head. Did anything stressful feel smaller out here today?"
+    },
+    {
+      "id": 231,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "The forest transitions so gracefully. Is there a change in your life you could handle more like that?"
+    },
+    {
+      "id": 232,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Things end so that new things can start — at least that’s what the forest does. Does that idea help you with anything right now?"
+    },
+    {
+      "id": 233,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Fall weather keeps changing on you. Did you pack right today, or did the trail surprise you?"
+    },
+    {
+      "id": 234,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Anything in your life that could use a rest — a habit, a project, a worry — ready for dormancy?"
+    },
+    {
+      "id": 235,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "The trees are exposed without their leaves. Does an open forest feel freeing or vulnerable to you?"
+    },
+    {
+      "id": 236,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Is there something in your life that needs quiet thought instead of more action?"
+    },
+    {
+      "id": 237,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "What’s one distraction you could cut out to make room for something that matters more?"
+    },
+    {
+      "id": 238,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Standing on a chilly ridge looking out — does it rearrange your priorities at all?"
+    },
+    {
+      "id": 239,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "You can almost see the finish now. Is that exciting, sad, or something in between?"
+    },
+    {
+      "id": 240,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Months of walking, every single day. What kind of resilience has that built in you?"
+    },
+    {
+      "id": 241,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "How do you feel about discomfort now compared to when you started?"
+    },
+    {
+      "id": 242,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "Look at what’s in your pack. That’s really all you need, isn’t it?"
+    },
+    {
+      "id": 243,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "When you’re back in the real world, what from out here do you want to hold onto?"
+    },
+    {
+      "id": 244,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "What have you learned about your own limits — loneliness, doubt, exhaustion — that you didn’t know before?"
+    },
+    {
+      "id": 245,
+      "season": "autumn",
+      "category": "reflection",
+      "hikerType": "thruHiker",
+      "text": "After this, what’s the next big thing you want to go after?"
+    },
+    {
+      "id": 246,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "How many colors can you find in the leaves right now? Try counting from yellow all the way to deep red."
+    },
+    {
+      "id": 247,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any mushrooms or fungi on the logs? What shapes and colors are you seeing?"
+    },
+    {
+      "id": 248,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "See any squirrels or chipmunks working overtime? What are they hauling around?"
+    },
+    {
+      "id": 249,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any frost or morning dew out there? The way it catches the light is something."
+    },
+    {
+      "id": 250,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Look at the dried wildflower seed heads. They’re basically tiny catapults for next year’s flowers."
+    },
+    {
+      "id": 251,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any birds flying in formation overhead? What direction are they heading?"
+    },
+    {
+      "id": 252,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Find a tree that’s only partly changed color. Which part turned first — top, bottom, one side?"
+    },
+    {
+      "id": 253,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Can you ID any trees just from their fallen leaves? Shape, color, and size are your clues."
+    },
+    {
+      "id": 254,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Any deer or larger animals out today? Are their coats thickening up for winter?"
+    },
+    {
+      "id": 255,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "How are the creek and river levels compared to spring? Way down, or still flowing strong?"
+    },
+    {
+      "id": 256,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Can you see the frost line on the mountains today? Where does everything suddenly look different?"
+    },
+    {
+      "id": 257,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Check out the lichen on the rocks. Does it look different now in the cooler, damper air?"
+    },
+    {
+      "id": 258,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Notice how low the sun sits at midday now? It’s wild how fast that changes in fall."
+    },
+    {
+      "id": 259,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Spot any tree cavities or nests? Someone’s probably getting ready to use those for the winter."
+    },
+    {
+      "id": 260,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Did you cross through any forest zones today that have already shut down for winter? What does that look like?"
+    },
+    {
+      "id": 261,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "With the canopy thinning, can you see more of the trail and understory? How’s visibility changing?"
+    },
+    {
+      "id": 262,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any signs of migration — birds, elk, anything moving through in big numbers?"
+    },
+    {
+      "id": 263,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How are the autumn rains and early frosts changing the trail surface? Any new washouts or slides?"
+    },
+    {
+      "id": 264,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How cold is the water getting in the rivers and lakes you’re passing?"
+    },
+    {
+      "id": 265,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any north-facing slopes already looking like winter? What’s different over there?"
+    },
+    {
+      "id": 266,
+      "season": "autumn",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "With seasonal closures and less trail maintenance, how’s your route-finding going?"
+    },
+    {
+      "id": 267,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Shorter days mean tighter timelines. Did you have to watch the clock today?"
+    },
+    {
+      "id": 268,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Sweating on the climbs, freezing on the breaks — how’d you manage your layers today?"
+    },
+    {
+      "id": 269,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Wet leaves hiding slippery rocks — any close calls today?"
+    },
+    {
+      "id": 270,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Cold morning, warm bed. What got you out the door and onto the trail anyway?"
+    },
+    {
+      "id": 271,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Any gusty wind on the exposed sections? How’d you handle it?"
+    },
+    {
+      "id": 272,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Did any of your gear not quite cut it in the cooler weather? What’s the fix for next time?"
+    },
+    {
+      "id": 273,
+      "season": "autumn",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Mist or fog blocking the views? How do you keep your enthusiasm when you can’t see what’s ahead?"
+    },
+    {
+      "id": 274,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Cold, dark, quiet. What got you out the door and onto the trail today?"
+    },
+    {
+      "id": 275,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "All those extra layers and winter gear — how did the weight feel today?"
+    },
+    {
+      "id": 276,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Was there a moment when you were genuinely cold? What did you do about it?"
+    },
+    {
+      "id": 277,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Ice or snow underfoot — any tricky footing today?"
+    },
+    {
+      "id": 278,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Grey sky, bare trees. How do you find the beauty in a stark winter landscape?"
+    },
+    {
+      "id": 279,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Any gear problems from the cold — frozen water bottles, stiff zippers? How’d you deal with it?"
+    },
+    {
+      "id": 280,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "explorer",
+      "text": "Ever try to work a zipper or a phone with gloves on? How’d that go today?"
+    },
+    {
+      "id": 281,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Winter doesn’t give you much margin. How’d you plan your route and timing today?"
+    },
+    {
+      "id": 282,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Sweating on the climb, then freezing when you stop — winter’s hardest balancing act. How’d you manage?"
+    },
+    {
+      "id": 283,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Break any trail through deep snow today? That’s a workout like no other."
+    },
+    {
+      "id": 284,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Snow covers everything — trail markers, the path itself. How’d you stay on route?"
+    },
+    {
+      "id": 285,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Was there a moment on a windy ridge when turning back sounded pretty appealing? What’d you do?"
+    },
+    {
+      "id": 286,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Eating and drinking before everything freezes solid — how’d you handle the logistics today?"
+    },
+    {
+      "id": 287,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "dayHiker",
+      "text": "Any moment where you chose the safe call over the fun one? That counts as a win."
+    },
+    {
+      "id": 288,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Miles of snow puts you deep inside your own head. Where’d your mind go today?"
+    },
+    {
+      "id": 289,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Your body’s burning fuel just to stay warm. How do you keep the calories and water coming?"
+    },
+    {
+      "id": 290,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Joints, skin, sleep — how’s your body holding up after weeks of winter backpacking?"
+    },
+    {
+      "id": 291,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Keeping gear from freezing overnight — filter, electronics, boots. What’s your system?"
+    },
+    {
+      "id": 292,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Stuck in a tiny shelter waiting out a storm — what goes through your mind?"
+    },
+    {
+      "id": 293,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Short days, long dark nights, relentless cold. How do you keep your head in the game?"
+    },
+    {
+      "id": 294,
+      "season": "winter",
+      "category": "challenge",
+      "hikerType": "thruHiker",
+      "text": "Solo winter traverse — what does real self-reliance feel like when there’s nobody to call?"
+    },
+    {
+      "id": 295,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "A warm car or a hot drink waiting at the end — how good does that sound right now?"
+    },
+    {
+      "id": 296,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Whatever layers are keeping you warm right now — they’re doing their job, huh?"
+    },
+    {
+      "id": 297,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Winter trails have a stillness you can’t find any other time. Did you feel that today?"
+    },
+    {
+      "id": 298,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Did you bring something warm to eat or drink? How much better did it make everything?"
+    },
+    {
+      "id": 299,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Your lungs handled freezing air and your legs pushed through snow. Your body showed up today."
+    },
+    {
+      "id": 300,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Did the sun break through at all today? Even a few minutes of winter sun feels like a reward."
+    },
+    {
+      "id": 301,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "explorer",
+      "text": "Someone knows you’re out here today. Who checked in on you or knew your plan?"
+    },
+    {
+      "id": 302,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Winter silence is a whole different kind of quiet. Where else can you find peace like this?"
+    },
+    {
+      "id": 303,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Microspikes, snowshoes, whatever got you traction today — winter opens up when you have the right tools."
+    },
+    {
+      "id": 304,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "The winter air makes everything look so crisp and far. Could you see forever today?"
+    },
+    {
+      "id": 305,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Someone cleared deadfall off this trail before winter set in. Unsung heroes."
+    },
+    {
+      "id": 306,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Find any shelter from the wind today? A good windbreak is worth its weight in gold out here."
+    },
+    {
+      "id": 307,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "You got out here when most people stayed in. That took something. Give yourself credit."
+    },
+    {
+      "id": 308,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "dayHiker",
+      "text": "Frost formations, icicles, snow blankets — you saw things today that most people never will."
+    },
+    {
+      "id": 309,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Crawling into a warm, dry sleeping bag after a frozen day — is there a better feeling anywhere?"
+    },
+    {
+      "id": 310,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Any businesses or trail angels still operating in the off-season? Those people are saints."
+    },
+    {
+      "id": 311,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "A clear weather window to cross a sketchy pass — how relieved were you?"
+    },
+    {
+      "id": 312,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Your stove is your lifeline right now — hot water, warm food, melting snow. How’s it treating you?"
+    },
+    {
+      "id": 313,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "The tiny community of winter hikers out here — there’s a bond in that, right? Who’s in your circle?"
+    },
+    {
+      "id": 314,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "When the trail vanished under snow, your nav skills kept you going. That’s no small thing."
+    },
+    {
+      "id": 315,
+      "season": "winter",
+      "category": "gratitude",
+      "hikerType": "thruHiker",
+      "text": "Your body adapted to this. Think about that — it actually figured out how to do this."
+    },
+    {
+      "id": 316,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Snow days, sledding, coming inside to warm up — any of that come back to you out here?"
+    },
+    {
+      "id": 317,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Remember a winter storm that kept you stuck inside? How does it feel to actually be out in it now?"
+    },
+    {
+      "id": 318,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "What’s the first time you remember seeing frost or ice forming somewhere and being amazed by it?"
+    },
+    {
+      "id": 319,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Got a comfort food that someone used to make on cold days? Can you almost taste it right now?"
+    },
+    {
+      "id": 320,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Ever been totally unprepared for the cold? That lesson probably changed how you pack now, right?"
+    },
+    {
+      "id": 321,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "What’s the coziest winter memory you’ve got? Who was there?"
+    },
+    {
+      "id": 322,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "explorer",
+      "text": "Got an old friend you haven’t talked to in a while? What winter memory do you share with them?"
+    },
+    {
+      "id": 323,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Remember your first winter hike? How far have your cold-weather skills come since then?"
+    },
+    {
+      "id": 324,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "When’s the last time nature stopped you in your tracks with something completely unexpected?"
+    },
+    {
+      "id": 325,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "What’s the most intense winter driving or travel you’ve ever done to get to a trailhead?"
+    },
+    {
+      "id": 326,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Ever spot an animal in the winter woods? Those encounters hit different when it’s cold and quiet."
+    },
+    {
+      "id": 327,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "You’ve got a piece of gear with years of stories in it. Which one is it, and what’s its best story?"
+    },
+    {
+      "id": 328,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Best winter conversation — by a fire, in a cabin, wherever. What was it about?"
+    },
+    {
+      "id": 329,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "dayHiker",
+      "text": "Is there a song, book, or movie that perfectly matches the mood of today’s frozen trail?"
+    },
+    {
+      "id": 330,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Remember the fall colors? Hard to believe it’s all white now. How does that shift feel?"
+    },
+    {
+      "id": 331,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "What was your lowest mental point earlier in this trek? Does today feel harder or different?"
+    },
+    {
+      "id": 332,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "That one trail town that felt like absolute paradise — where was it and what made it so good?"
+    },
+    {
+      "id": 333,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Any cold-weather advice from someone more experienced that’s actually saved you this week?"
+    },
+    {
+      "id": 334,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Home — does it feel like a real place anymore, or more like a dream from another life?"
+    },
+    {
+      "id": 335,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "Best laugh on trail recently — what happened, and who was there?"
+    },
+    {
+      "id": 336,
+      "season": "winter",
+      "category": "memory",
+      "hikerType": "thruHiker",
+      "text": "All those hours of quiet winter walking — has anything clicked or become clear that wouldn’t have otherwise?"
+    },
+    {
+      "id": 337,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Any tracks in the snow? Who else has been through here, and which way were they going?"
+    },
+    {
+      "id": 338,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Check out how the ice is forming along a creek or puddle edge. What patterns do you see?"
+    },
+    {
+      "id": 339,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Bare trees against the winter sky have such interesting shapes. What do they look like to you?"
+    },
+    {
+      "id": 340,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "How are the evergreens holding up under all that snow weight?"
+    },
+    {
+      "id": 341,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Spot any birds that stuck around for winter? They’re all fluffed up trying to stay warm."
+    },
+    {
+      "id": 342,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "What’s the snow like today — powdery, crunchy, icy, wet? How does the sun change it?"
+    },
+    {
+      "id": 343,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "explorer",
+      "text": "Winter sunsets and sunrises have their own color palette. What did the sky look like today?"
+    },
+    {
+      "id": 344,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Any frozen waterfalls or ice seeps today? Those layers and shapes are wild."
+    },
+    {
+      "id": 345,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Which slopes are holding snow and which ones are blown bare? Wind tells a story."
+    },
+    {
+      "id": 346,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "See any tiny tunnels or holes in the snow? Something small is living underneath all that."
+    },
+    {
+      "id": 347,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "How does the cold change the creek — is it quieter, choked with ice, barely moving?"
+    },
+    {
+      "id": 348,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Can you spot any buds on the trees or plants that are just waiting for spring? They’re already there."
+    },
+    {
+      "id": 349,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "The winter sky on a clear day is a completely different blue. Why do you think that is?"
+    },
+    {
+      "id": 350,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "dayHiker",
+      "text": "Find any animal shelters — a deer bed in the snow, a nest in bare branches, a hollowed log?"
+    },
+    {
+      "id": 351,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How did the snowpack change across different elevations and slopes today?"
+    },
+    {
+      "id": 352,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any rocks splitting from frost? The cold literally breaks mountains apart, slowly."
+    },
+    {
+      "id": 353,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "More wildlife near the valleys, fewer up high? How’s the animal density shifting as you move?"
+    },
+    {
+      "id": 354,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Any wind-sculpted snow formations on the ridgelines? Those shapes are pure physics."
+    },
+    {
+      "id": 355,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "The trees up at treeline are shaped by decades of brutal wind. What do they look like right now?"
+    },
+    {
+      "id": 356,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "How’s the water quality from winter sources? Is melting snow giving you clean water or not so much?"
+    },
+    {
+      "id": 357,
+      "season": "winter",
+      "category": "nature",
+      "hikerType": "thruHiker",
+      "text": "Did you watch a weather front move through today? Winter fronts across mountains are dramatic."
+    },
+    {
+      "id": 358,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Everything’s stripped down to the essentials out here. Does that make you think about what’s really essential in your life?"
+    },
+    {
+      "id": 359,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Winter is for resting. Are you letting yourself rest in your regular life, or are you always pushing?"
+    },
+    {
+      "id": 360,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "This quiet, frozen world — does it quiet anything down inside you too?"
+    },
+    {
+      "id": 361,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Is anything in your life in a winter phase right now — quiet, waiting, getting ready for what’s next?"
+    },
+    {
+      "id": 362,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "What does being resilient look like on a day like today?"
+    },
+    {
+      "id": 363,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "Bare branches, brown grass, everything dormant — and it’s still beautiful. Can you see yourself that way too?"
+    },
+    {
+      "id": 364,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "explorer",
+      "text": "The season is quiet and simple. What in your daily life could use that same energy?"
+    },
+    {
+      "id": 365,
+      "season": "winter",
+      "category": "reflection",
+      "hikerType": "dayHiker",
+      "text": "Fresh snow covers everything. If you could start anything fresh right now, what would it be?"
+    }
+  ]
+}
