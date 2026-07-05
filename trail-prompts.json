@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "prompts": [
     {
       "id": 1,
@@ -818,7 +818,7 @@
       "season": "summer",
       "category": "reflection",
       "hikerType": "explorer",
-      "text": "Standing in the middle of the woods — what does freedom feel like right now?"
+      "text": "Standing in the middle of the woods — what does freedom feel like in this moment?"
     },
     {
       "id": 118,
